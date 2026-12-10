@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.15)
+project(SmartDownloading)
+
+set(CMAKE_CXX_STANDARD 17)
+
+add_executable(SmartDownloading
+    src/main.cpp 
+    src/ScanFolder.cpp
+    src/ManageFile.cpp
+    resource.rc
+)
+
+target_include_directories(SmartDownloading PRIVATE include)
+target_link_libraries(SmartDownloading shell32 ole32)
+set(CMAKE_EXE_LINKER_FLAGS "-static")

@@ -1,0 +1,34 @@
+#include <windows.h>
+
+// 1. Uygulama İkonu (Dosya yolu resource.rc ile aynı klasördeyse sadece adını yazın)
+IDI_ICON1 ICON "app.ico"
+
+// 2. Uygulama Sürüm ve Şirket Bilgileri (Sağ tık -> Özellikler -> Ayrıntılar kısmında görünür)
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041f04b0" // Türkçe karakter desteği
+        BEGIN
+            VALUE "CompanyName", "Baris Yazilim"
+            VALUE "FileDescription", "SmartDownloading"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "SmartDownloading.exe"
+            VALUE "LegalCopyright", "Copyright (C) 2026 Baris"
+            VALUE "OriginalFilename", "SmartDownloading.exe"
+            VALUE "ProductName", "SmartDownloading"
+            VALUE "ProductVersion", "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x041F, 1200
+    END
+END

@@ -1,0 +1,3 @@
+C:/Users/bariss/Desktop/SmartDownloading/build/CMakeFiles/SmartDownloading.dir
+C:/Users/bariss/Desktop/SmartDownloading/build/CMakeFiles/edit_cache.dir
+C:/Users/bariss/Desktop/SmartDownloading/build/CMakeFiles/rebuild_cache.dir

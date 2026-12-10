@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/bariss/Desktop/SmartDownloading/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/bariss/Desktop/SmartDownloading/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SmartDownloading.dir\\src\\main.cpp.obj -c C:\\Users\\bariss\\Desktop\\SmartDownloading\\src\\main.cpp",
+  "file": "C:/Users/bariss/Desktop/SmartDownloading/src/main.cpp",
+  "output": "C:/Users/bariss/Desktop/SmartDownloading/build/CMakeFiles/SmartDownloading.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/bariss/Desktop/SmartDownloading/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/bariss/Desktop/SmartDownloading/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SmartDownloading.dir\\src\\ScanFolder.cpp.obj -c C:\\Users\\bariss\\Desktop\\SmartDownloading\\src\\ScanFolder.cpp",
+  "file": "C:/Users/bariss/Desktop/SmartDownloading/src/ScanFolder.cpp",
+  "output": "C:/Users/bariss/Desktop/SmartDownloading/build/CMakeFiles/SmartDownloading.dir/src/ScanFolder.cpp.obj"
+},
+{
+  "directory": "C:/Users/bariss/Desktop/SmartDownloading/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/bariss/Desktop/SmartDownloading/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SmartDownloading.dir\\src\\ManageFile.cpp.obj -c C:\\Users\\bariss\\Desktop\\SmartDownloading\\src\\ManageFile.cpp",
+  "file": "C:/Users/bariss/Desktop/SmartDownloading/src/ManageFile.cpp",
+  "output": "C:/Users/bariss/Desktop/SmartDownloading/build/CMakeFiles/SmartDownloading.dir/src/ManageFile.cpp.obj"
+},
+{
+  "directory": "C:/Users/bariss/Desktop/SmartDownloading/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\windres.exe -O coff -I C:/Users/bariss/Desktop/SmartDownloading/include C:\\Users\\bariss\\Desktop\\SmartDownloading\\resource.rc CMakeFiles\\SmartDownloading.dir\\resource.rc.obj",
+  "file": "C:/Users/bariss/Desktop/SmartDownloading/resource.rc",
+  "output": "C:/Users/bariss/Desktop/SmartDownloading/build/CMakeFiles/SmartDownloading.dir/resource.rc.obj"
+}
+]
